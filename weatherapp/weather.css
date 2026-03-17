@@ -1,0 +1,63 @@
+.weatherform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: rgb(255, 191, 0);
+    padding: 20px;
+    top:50px;
+    position: relative;
+      
+
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255);
+    margin :0;
+    flex-direction: column;
+    align-items: center;
+}
+.button{
+    background-color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 20px;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 30px;
+    box-shadow: 30px 20px 50px rgba(0, 0, 0, 0.5);
+}
+.button:hover{
+    background-color: rgb(119, 255, 0);
+    
+}
+.title{
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    position: relative;
+    top:0px;
+    background-color: rgb(255, 191, 0);
+    height:100px;
+    width: 100%;
+}
+.card{
+    background-color: rgb(0, 200, 255);
+  font-size: large;
+    padding: 20px;
+border-radius: 30px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    display: flex;
+    box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.5);
+    
+
+}
+.weatherEmoji{
+    font-size: 30px;
+    padding: 0px;
+    margin:0px;
+}
